@@ -205,3 +205,26 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# --- Project data / artifacts (embeddings & corpora) ---
+data/
+datasets/
+artifacts/
+results/
+checkpoints/
+
+# Large embedding/model files
+*.vec
+*.bin
+*.ftz
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Mac OS junk
+.DS_Store
+
+**/__pycache__/
